@@ -1,0 +1,8 @@
+[
+  {"sourcePart": "BP8", "sourceColor": "gray", "companyPart": "DEMO-BP08", "companyColor": "GY"},
+  {"sourcePart": "3003", "sourceColor": "blue", "companyPart": "DEMO-B22", "companyColor": "BL"},
+  {"sourcePart": "3001", "sourceColor": "white", "companyPart": "DEMO-B24", "companyColor": "WH"},
+  {"sourcePart": "3001", "sourceColor": "blue", "companyPart": "DEMO-B24", "companyColor": "BL"},
+  {"sourcePart": "3004", "sourceColor": "yellow", "companyPart": "DEMO-B12", "companyColor": "YL"},
+  {"sourcePart": "3005", "sourceColor": "red", "companyPart": "DEMO-B11", "companyColor": "RD"}
+]

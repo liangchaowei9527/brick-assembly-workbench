@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "积木礼物盒 · 完整说明书测试",
+  "sourceNote": "按 Tumbly 公开说明书 Present 的全部 3 步手工录入，共 9 件。https://tumbly.ai/blocks/builds/present/",
+  "parts": [
+    {"id": "red-base-left", "sourcePart": "3001", "sourceColor": "red", "type": "2x4", "color": "R", "x": 0, "y": 0, "z": 0, "rotation": 90},
+    {"id": "red-base-right", "sourcePart": "3001", "sourceColor": "red", "type": "2x4", "color": "R", "x": 2, "y": 0, "z": 0, "rotation": 90},
+    {"id": "yellow-band-back", "sourcePart": "3001", "sourceColor": "yellow", "type": "2x4", "color": "Y", "x": 0, "y": 1, "z": 0, "rotation": 0},
+    {"id": "yellow-band-front", "sourcePart": "3001", "sourceColor": "yellow", "type": "2x4", "color": "Y", "x": 0, "y": 1, "z": 2, "rotation": 0},
+    {"id": "red-top-left", "sourcePart": "3001", "sourceColor": "red", "type": "2x4", "color": "R", "x": 0, "y": 2, "z": 0, "rotation": 90},
+    {"id": "red-top-right", "sourcePart": "3001", "sourceColor": "red", "type": "2x4", "color": "R", "x": 2, "y": 2, "z": 0, "rotation": 90},
+    {"id": "yellow-knot", "sourcePart": "3003", "sourceColor": "yellow", "type": "2x2", "color": "Y", "x": 1, "y": 3, "z": 1, "rotation": 0},
+    {"id": "yellow-loop-left", "sourcePart": "3004", "sourceColor": "yellow", "type": "1x2", "color": "Y", "x": 0, "y": 4, "z": 2, "rotation": 0},
+    {"id": "yellow-loop-right", "sourcePart": "3004", "sourceColor": "yellow", "type": "1x2", "color": "Y", "x": 2, "y": 4, "z": 1, "rotation": 0}
+  ]
+}

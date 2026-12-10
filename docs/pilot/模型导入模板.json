@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 2,
+  "name": "模型导入模板",
+  "sourceNote": "示例字段。请换成您自己的逐件数据。",
+  "parts": [
+    {"id": "base", "sourcePart": "BP8", "sourceColor": "gray", "type": "baseplate", "color": "S", "x": 0, "y": -0.625, "z": 0, "height": 0.625, "rotation": 0},
+    {"id": "pillar-L", "sourcePart": "3003", "sourceColor": "blue", "type": "2x2", "color": "B", "x": 1, "y": 0, "z": 2, "height": 3, "rotation": 0},
+    {"id": "tile", "sourcePart": "3068b", "sourceColor": "yellow", "type": "tile-2x2", "color": "Y", "x": 1, "y": 3, "z": 2, "height": 1, "rotation": 0}
+  ]
+}

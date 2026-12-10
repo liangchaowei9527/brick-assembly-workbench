@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "name": "LEGO 10668 官方说明书对照 · 第 7 页前三步",
+  "sourceNote": "根据官方说明书第 7 页步骤 1–3 的可见标准砖手工录入。仅用于软件对照。",
+  "parts": [
+    {"id": "green", "sourcePart": "3001", "sourceColor": "lime", "type": "2x4", "color": "L", "x": 0, "y": 0, "z": 0, "rotation": 0},
+    {"id": "white-1", "sourcePart": "3001", "sourceColor": "white", "type": "2x4", "color": "W", "x": 0, "y": 1, "z": 0, "rotation": 0},
+    {"id": "white-2", "sourcePart": "3001", "sourceColor": "white", "type": "2x4", "color": "W", "x": 0, "y": 2, "z": 0, "rotation": 0},
+    {"id": "pink-1", "sourcePart": "3001", "sourceColor": "pink", "type": "2x4", "color": "P", "x": 0, "y": 3, "z": 0, "rotation": 0},
+    {"id": "pink-2", "sourcePart": "3001", "sourceColor": "pink", "type": "2x4", "color": "P", "x": 0, "y": 4, "z": 0, "rotation": 0}
+  ]
+}

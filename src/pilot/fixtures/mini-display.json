@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "迷你展台",
+  "sourceNote": "原创合成试点样例，目录中的企业料号和色号均为演示数据。",
+  "parts": [
+    {"id": "base", "sourcePart": "BP8", "sourceColor": "gray", "type": "baseplate", "color": "S", "x": 0, "y": -1, "z": 0, "rotation": 0},
+    {"id": "pillar-L", "sourcePart": "3003", "sourceColor": "blue", "type": "2x2", "color": "B", "x": 1, "y": 0, "z": 2, "rotation": 0},
+    {"id": "pillar-R", "sourcePart": "3003", "sourceColor": "blue", "type": "2x2", "color": "B", "x": 5, "y": 0, "z": 2, "rotation": 180},
+    {"id": "rail", "sourcePart": "3001", "sourceColor": "white", "type": "2x4", "color": "W", "x": 2, "y": 0, "z": 5, "rotation": 0},
+    {"id": "cap-L", "sourcePart": "3004", "sourceColor": "yellow", "type": "1x2", "color": "Y", "x": 1, "y": 1, "z": 2, "rotation": 90},
+    {"id": "cap-R", "sourcePart": "3004", "sourceColor": "yellow", "type": "1x2", "color": "Y", "x": 5, "y": 1, "z": 2, "rotation": 90},
+    {"id": "beam", "sourcePart": "3001", "sourceColor": "blue", "type": "2x4", "color": "B", "x": 2, "y": 1, "z": 5, "rotation": 180},
+    {"id": "lamp-L", "sourcePart": "3005", "sourceColor": "red", "type": "1x1", "color": "R", "x": 2, "y": 2, "z": 5, "rotation": 0},
+    {"id": "lamp-R", "sourcePart": "3005", "sourceColor": "red", "type": "1x1", "color": "R", "x": 5, "y": 2, "z": 5, "rotation": 0}
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "sourcePart": "3867",
+    "sourceColor": "2",
+    "companyPart": "0001",
+    "companyColor": "绿色"
+  },
+  {
+    "sourcePart": "3024",
+    "sourceColor": "4",
+    "companyPart": "0002",
+    "companyColor": "红色"
+  },
+  {
+    "sourcePart": "3070b",
+    "sourceColor": "14",
+    "companyPart": "0003A",
+    "companyColor": "黄色"
+  },
+  {
+    "sourcePart": "fixture-insert",
+    "sourceColor": "1",
+    "companyPart": "0004",
+    "companyColor": "蓝色"
+  }
+]

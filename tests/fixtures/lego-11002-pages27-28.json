@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "name": "LEGO 11002 官方说明书对照 · 花座前三步",
+  "sourceNote": "根据官方说明书第 27–28 页的可见零件手工录入。仅用于软件对照。",
+  "parts": [
+    {"id": "base", "sourcePart": "3001", "sourceColor": "blue", "type": "2x4", "color": "B", "x": 0, "y": 0, "z": 0, "rotation": 0},
+    {"id": "blue-left", "sourcePart": "3004", "sourceColor": "blue", "type": "1x2", "color": "B", "x": 0, "y": 1, "z": 0, "rotation": 90},
+    {"id": "blue-right", "sourcePart": "3004", "sourceColor": "blue", "type": "1x2", "color": "B", "x": 3, "y": 1, "z": 0, "rotation": 90},
+    {"id": "purple-left", "sourcePart": "3004", "sourceColor": "purple", "type": "1x2", "color": "V", "x": 0, "y": 2, "z": 0, "rotation": 90},
+    {"id": "purple-right", "sourcePart": "3004", "sourceColor": "purple", "type": "1x2", "color": "V", "x": 3, "y": 2, "z": 0, "rotation": 90}
+  ]
+}

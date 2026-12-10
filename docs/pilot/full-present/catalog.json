@@ -1,0 +1,6 @@
+[
+  {"sourcePart": "3001", "sourceColor": "red", "companyPart": "TEST-B24", "companyColor": "RED"},
+  {"sourcePart": "3001", "sourceColor": "yellow", "companyPart": "TEST-B24", "companyColor": "YELLOW"},
+  {"sourcePart": "3003", "sourceColor": "yellow", "companyPart": "TEST-B22", "companyColor": "YELLOW"},
+  {"sourcePart": "3004", "sourceColor": "yellow", "companyPart": "TEST-B12", "companyColor": "YELLOW"}
+]

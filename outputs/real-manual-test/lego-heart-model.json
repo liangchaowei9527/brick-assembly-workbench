@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "name": "LEGO 蓝白爱心 · 实拍手测",
+  "sourceNote": "按 STEAMsational 的实拍和用料表逐件录入。照片未标注蓝色色号，按可见颜色选用公开目录对应料号。https://www.steamsational.com/lego-heart/",
+  "parts": [
+    {"id": "point", "sourcePart": "3003", "sourceColor": "medium-azur", "type": "2x2", "color": "C", "x": 3, "y": 0, "z": 0, "rotation": 0},
+    {"id": "lower-center", "sourcePart": "3001", "sourceColor": "white", "type": "2x4", "color": "W", "x": 2, "y": 1, "z": 0, "rotation": 0},
+    {"id": "lower-left", "sourcePart": "3001", "sourceColor": "bright-blue", "type": "2x4", "color": "B", "x": 0, "y": 2, "z": 0, "rotation": 0},
+    {"id": "lower-right", "sourcePart": "3001", "sourceColor": "medium-azur", "type": "2x4", "color": "C", "x": 4, "y": 2, "z": 0, "rotation": 0},
+    {"id": "middle-left", "sourcePart": "3001", "sourceColor": "white", "type": "2x4", "color": "W", "x": 0, "y": 3, "z": 0, "rotation": 0},
+    {"id": "middle-right", "sourcePart": "3001", "sourceColor": "bright-blue", "type": "2x4", "color": "B", "x": 4, "y": 3, "z": 0, "rotation": 0},
+    {"id": "upper-left", "sourcePart": "3003", "sourceColor": "bright-blue", "type": "2x2", "color": "B", "x": 0, "y": 4, "z": 0, "rotation": 0},
+    {"id": "upper-center", "sourcePart": "3001", "sourceColor": "bright-blue", "type": "2x4", "color": "B", "x": 2, "y": 4, "z": 0, "rotation": 0},
+    {"id": "upper-right", "sourcePart": "3003", "sourceColor": "white", "type": "2x2", "color": "W", "x": 6, "y": 4, "z": 0, "rotation": 0},
+    {"id": "lobe-left", "sourcePart": "3003", "sourceColor": "white", "type": "2x2", "color": "W", "x": 1, "y": 5, "z": 0, "rotation": 0},
+    {"id": "lobe-right", "sourcePart": "3003", "sourceColor": "white", "type": "2x2", "color": "W", "x": 5, "y": 5, "z": 0, "rotation": 0}
+  ]
+}

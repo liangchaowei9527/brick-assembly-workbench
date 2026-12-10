@@ -1,0 +1,1 @@
+"""Local brick assembly workbench."""
